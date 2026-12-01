@@ -23,7 +23,7 @@ export const PERSONAL_INFO = {
   location: 'Chennai, India (Open to Remote)', // Replace with your city/country
   resume: {
     fileUrl: '/resume.pdf',
-    fileName: 'Arunkumar_MERN_Stack_Developer_Resume.pdf',
+    fileName: 'Arunkumar_Resume.pdf',
   },
   socials: {
     linkedin: 'https://www.linkedin.com/in/your-linkedin-username',
