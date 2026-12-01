@@ -9,4 +9,5 @@ server/node_modules
 server/.env
 server/.env.*
 !server/.env.example
+.firebase/
 .DS_Store
