@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arunkumar | MERN Stack & Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Arunkumar — MERN Stack Developer with 2+ years of experience building scalable enterprise web applications, RESTful APIs, and modern interactive user interfaces."
+    />
+    <meta
+      name="keywords"
+      content="MERN Stack Developer, Full Stack Developer, React.js, Node.js, Express.js, MongoDB, JavaScript, Software Developer Portfolio"
+    />
+    <meta name="author" content="Arunkumar" />
+    <meta name="theme-color" content="#07090F" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Arunkumar | MERN Stack & Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="MERN Stack Developer with 2+ years of professional experience building enterprise platforms, HR systems, and full-stack applications."
+    />
+    <meta property="og:url" content="https://your-portfolio-domain.com/" />
+    <meta property="og:site_name" content="Arunkumar Portfolio" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Arunkumar | MERN Stack & Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="MERN Stack Developer with 2+ years of professional experience building enterprise platforms, HR systems, and full-stack applications."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://your-portfolio-domain.com/" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'dark');
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.classList.toggle('light', theme === 'light');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#07090F] dark:text-slate-100 antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

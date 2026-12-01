@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+server/node_modules
+server/.env
+server/.env.*
+!server/.env.example
+.DS_Store
