@@ -90,18 +90,18 @@ export function ContactSection() {
     const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
     const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
     const apiUrl = import.meta.env.VITE_CONTACT_API_URL || '/api/contact';
-
+    console.log("fewfewfew: ", serviceId, templateId, publicKey)
     try {
       if (serviceId && templateId && publicKey) {
         await emailjs.send(
           serviceId,
           templateId,
           {
-            from_name: formData.name.trim(),
-            from_email: formData.email.trim(),
-            subject: formData.subject.trim(),
+            title: formData.subject.trim(),
+            name: formData.name.trim(),
+            time: Date.now(),
             message: formData.message.trim(),
-            to_name: PERSONAL_INFO.name,
+            email: formData.email.trim(),
           },
           { publicKey }
         );
@@ -122,7 +122,7 @@ export function ContactSection() {
         if (!response.ok) {
           throw new Error(
             payload.error ||
-              'Contact service is not configured yet. Please email directly using the link on the left.'
+            'Contact service is not configured yet. Please email directly using the link on the left.'
           );
         }
       }

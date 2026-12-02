@@ -94,11 +94,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col sm:flex-row items-center justify-between gap-2 border-t border-slate-200/70 dark:border-slate-800/80 pt-6 text-xs text-slate-500 dark:text-slate-400">
+        <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-2 border-t border-slate-200/70 dark:border-slate-800/80 pt-6 text-xs text-slate-500 dark:text-slate-400">
           <p>
             &copy; {currentYear} {PERSONAL_INFO.name}. All rights reserved.
           </p>
-          <p>Built with React, Tailwind CSS, Framer Motion &amp; Three.js</p>
+          {/* <p>Built with React, Tailwind CSS, Framer Motion &amp; Three.js</p> */}
         </div>
       </div>
     </footer>

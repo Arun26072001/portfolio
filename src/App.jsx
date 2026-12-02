@@ -24,24 +24,48 @@ function PortfolioLayout() {
 
     if (elements.length === 0) return undefined;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    let rafId = null;
 
-        if (visible.length > 0) {
-          setActiveSection(visible[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0.1, 0.25, 0.5],
+    const updateActiveSection = () => {
+      rafId = null;
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+      if (atBottom) {
+        setActiveSection(elements[elements.length - 1].id);
+        return;
       }
-    );
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+      // Use a viewport trigger line below the fixed navbar so tall sections
+      // (such as Experience and Articles) remain active regardless of height.
+      const triggerY = Math.min(200, Math.max(110, window.innerHeight * 0.28));
+      let currentId = elements[0].id;
+
+      for (const el of elements) {
+        if (el.getBoundingClientRect().top <= triggerY) {
+          currentId = el.id;
+        } else {
+          break;
+        }
+      }
+
+      setActiveSection(currentId);
+    };
+
+    const scheduleUpdate = () => {
+      if (rafId !== null) return;
+      rafId = window.requestAnimationFrame(updateActiveSection);
+    };
+
+    updateActiveSection();
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate, { passive: true });
+
+    return () => {
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', scheduleUpdate);
+      window.removeEventListener('resize', scheduleUpdate);
+    };
   }, []);
 
   return (

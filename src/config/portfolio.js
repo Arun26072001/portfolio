@@ -6,12 +6,14 @@
  */
 
 export const PERSONAL_INFO = {
-  brandInitials: 'AK',
-  name: 'Arunkumar', // Replace with your full name
+  brandInitials: 'AD',
+  name: 'Arunkumar',
   roleTitles: [
     'MERN Stack Developer',
     'Full Stack Developer',
     'Software Developer',
+    'Frontend Developer',
+    'Backend Developer'
   ],
   availability: {
     isAvailable: true,
@@ -19,18 +21,18 @@ export const PERSONAL_INFO = {
   },
   heroSummary:
     'Building scalable enterprise web applications, resilient RESTful APIs, and intuitive user interfaces with MongoDB, Express.js, React.js, and Node.js — backed by 2+ years of production engineering experience.',
-  email: 'arunkumar.dev@example.com', // Replace with your email address
-  location: 'Chennai, India (Open to Remote)', // Replace with your city/country
+  email: 'arunkumaradmail@gmail.com', // Replace with your email address
+  location: 'Madurai, India (Open to Remote)', // Replace with your city/country
   resume: {
     fileUrl: '/resume.pdf',
     fileName: 'Arunkumar_Resume.pdf',
   },
   socials: {
-    linkedin: 'https://www.linkedin.com/in/your-linkedin-username',
-    github: 'https://github.com/your-github-username',
-    instagram: 'https://www.instagram.com/your-instagram-username',
-    leetcode: 'https://leetcode.com/u/your-leetcode-username',
-    hackerrank: 'https://www.hackerrank.com/profile/your-hackerrank-username',
+    linkedin: 'https://www.linkedin.com/in/arun-kumar-ad/',
+    github: 'https://github.com/Arun26072001',
+    instagram: 'https://www.instagram.com/arun_kumar_26701/',
+    leetcode: 'https://leetcode.com/u/Arun_kumar_ad/',
+    // hackerrank: 'https://www.hackerrank.com/profile/your-hackerrank-username',
   },
 };
 
@@ -98,9 +100,9 @@ export const EXPERIENCE_DATA = [
   {
     id: 'iaaxin',
     company: 'IAAXIN',
-    role: '[Job Designation — e.g., MERN Stack Developer]', // Replace with your official title
-    period: '[Start Date] – [End Date]', // Replace with actual dates (e.g., Jul 2024 – Present)
-    location: '[Location / Mode]', // Replace with actual location
+    role: 'Software Engineer',
+    period: 'Sept 2024 – Sep 2025',
+    location: 'Karur, Tamil Nadu',
     project: 'Super Admin Panel',
     projectTag: 'Centralized Business Management Platform',
     summary:
@@ -113,12 +115,12 @@ export const EXPERIENCE_DATA = [
       'Invoice generation, payment tracking, and Razorpay payment gateway integration with webhook verification.',
       'Automated business workflows reducing manual operational intervention across billing and provisioning.',
     ],
-    techStack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Razorpay API', 'Google Workspace API', 'REST APIs'],
+    techStack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Razorpay API', 'Google Workspace API', 'REST APIs', 'Redis', 'RabitMQ', 'MeiliSearch', 'Agenda'],
   },
   {
     id: 'webnexs',
     company: 'Webnexs',
-    role: 'Junior Application Developer', // Replace with your official title
+    role: 'Junior Application Developer',
     period: 'May 2024 – Aug 2025', // Replace with actual dates (e.g., Jan 2023 – Jun 2024)
     location: 'Chennai, Tamil Nadu', // Replace with actual location
     project: 'NexsHR – Human Resource Management System',
@@ -134,6 +136,24 @@ export const EXPERIENCE_DATA = [
       'Automated email notifications for leave decisions, onboarding events, and payroll alerts.',
     ],
     techStack: ['React.js', 'Redux Toolkit', 'Node.js', 'Express.js', 'MongoDB', 'RBAC', 'Nodemailer'],
+  },
+  {
+    id: 'rbctravels',
+    company: 'RBCTravels',
+    role: 'WordPress Web Developer (Helper)',
+    period: 'Nov 2022 – Aug 2023',
+    location: 'Madurai, Tamil Nadu',
+    project: 'Travel & Marketing Websites',
+    projectTag: 'Web Development & Digital Presence',
+    summary:
+      'Delivered and managed responsive, high-performance WordPress websites while gathering client requirements end-to-end and improving organic visibility through SEO and digital marketing.',
+    contributions: [
+      'Delivered and managed responsive, high-performance WordPress websites tailored to business goals.',
+      'Gathered client requirements end-to-end and translated them into structured, user-friendly pages.',
+      'Implemented SEO best practices to improve search engine rankings and organic website traffic.',
+      'Created marketing materials and managed social media content to support brand engagement.',
+    ],
+    techStack: ['WordPress', 'HTML5', 'CSS3', 'Responsive Design', 'SEO', 'Content Management'],
   },
 ];
 
@@ -320,8 +340,8 @@ export const PROJECTS_DATA = [
       'Interactive trip itinerary builder & real-time booking status tracking',
       'JWT-secured authentication & mobile user profile / reservation history',
     ],
-    githubUrl: 'https://github.com/your-github-username/travel-management-system',
-    liveUrl: '', // Leave empty if not currently deployed; UI gracefully shows only available links
+    githubUrl: 'https://github.com/Arun26072001/taxi_booking_application',
+    liveUrl: '',
     details: {
       problem:
         'Travelers need a fast, intuitive mobile experience to browse curated tour packages, organize trip schedules on the go, and track booking confirmations in one place.',
@@ -440,7 +460,7 @@ export const CODING_PROFILES = [
   {
     id: 'leetcode',
     name: 'LeetCode',
-    handle: '@your-leetcode-username', // Replace with your handle
+    handle: 'https://leetcode.com/u/Arun_kumar_ad/', // Replace with your handle
     url: PERSONAL_INFO.socials.leetcode,
     description:
       'Practicing Data Structures & Algorithms across arrays, trees, graphs, and dynamic programming to strengthen problem-solving efficiency.',
@@ -453,28 +473,28 @@ export const CODING_PROFILES = [
   {
     id: 'github',
     name: 'GitHub',
-    handle: '@your-github-username', // Replace with your real GitHub username to enable live public API stats
+    handle: 'https://github.com/Arun26072001', // Replace with your real GitHub username to enable live public API stats
     githubUsername: '', // Set your exact GitHub username (e.g., 'octocat') to fetch verified public repo count
     url: PERSONAL_INFO.socials.github,
     description:
       'Hosting full-stack MERN projects, reusable React components, backend REST API templates, and open-source explorations.',
     stats: [
       { label: 'Public Repositories', value: 'Configure username' },
-      { label: 'Primary Stack', value: 'JS / MERN / Python' },
+      { label: 'Primary Stack', value: 'JS / MERN' },
     ],
     accent: 'cyan',
   },
-  {
-    id: 'hackerrank',
-    name: 'HackerRank',
-    handle: '@your-hackerrank-username', // Replace with your handle
-    url: PERSONAL_INFO.socials.hackerrank,
-    description:
-      'Validating core fundamentals in JavaScript, Python, SQL queries, and algorithmic problem-solving challenges.',
-    stats: [
-      { label: 'Skill Tracks', value: 'JS • Python • SQL' },
-      { label: 'Practice Focus', value: 'Problem Solving' },
-    ],
-    accent: 'emerald',
-  },
+  // {
+  //   id: 'hackerrank',
+  //   name: 'HackerRank',
+  //   handle: '@your-hackerrank-username', // Replace with your handle
+  //   url: PERSONAL_INFO.socials.hackerrank,
+  //   description:
+  //     'Validating core fundamentals in JavaScript, Python, SQL queries, and algorithmic problem-solving challenges.',
+  //   stats: [
+  //     { label: 'Skill Tracks', value: 'JS • Python • SQL' },
+  //     { label: 'Practice Focus', value: 'Problem Solving' },
+  //   ],
+  //   accent: 'emerald',
+  // },
 ];
